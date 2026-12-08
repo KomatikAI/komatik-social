@@ -13,3 +13,4 @@
 ## 2026-12-08 (Tue, by hand with Lilly)
 - Rewrote C-14, C-15, C-16, C-17 hook-first (one-line covers, specific payoffs, real words in every drawing, new captions). Images moved to posts/C-NN-v2; all eight Metricool posts updated in place, same dates.
 - Writing rules added to the autopost task.
+- Rewrote C-01 (Dec 9) hook-first as v12: cover is the hook alone, repeats cut, close pays off the hook ("Do it once. Get your evenings back."). Images in posts/C-01-v12 and C-01LI-v12; the three Metricool posts updated in place.
