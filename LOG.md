@@ -9,3 +9,7 @@
   - TikTok: https://app.metricool.com/planner/calendar?blogId=7037965&openWithPostUuid=5262894637969720112
 - No LinkedIn (no LinkedIn variant).
 - Still unbuilt: "Your busy week has its own rules" (days/2026-11-03.json, a Thanksgiving-week idea). No days file is newer than 2026-11-04.
+
+## 2026-12-08 (Tue, by hand with Lilly)
+- Rewrote C-14, C-15, C-16, C-17 hook-first (one-line covers, specific payoffs, real words in every drawing, new captions). Images moved to posts/C-NN-v2; all eight Metricool posts updated in place, same dates.
+- Writing rules added to the autopost task.
